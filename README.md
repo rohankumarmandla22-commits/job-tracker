@@ -11,4 +11,4 @@ A web app to keep track of job and internship applications.
 HTML, CSS, JavaScript
 
 ## Live demo
-[paste link]
+[https://rohankumarmandla22-commits.github.io/job-tracker/]
